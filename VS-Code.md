@@ -1,4 +1,4 @@
-# with VS Code
+# Vim plug in
 
 * wrap and `j' and `k':
 ```
