@@ -11,6 +11,24 @@
 
 # Vim plug in
 
+* turn off some vim handles
+
+For example, in this way
+```
+    "vim.handleKeys": {
+        "<C-b>": false,
+        "<C-c>": false,
+        "<C-j>": false,
+        "<C-v>": false
+    }
+```
+| key    | what vim does | alternative |
+| ----------- | ----------- | -- |
+| `C-b`       | backward by one page | `C-u` twice       |
+| `C-c`, `C-v`   | exit insert mode, visual block        | not really needed |
+| `C-j` | add a line break | `<Enter>` |
+
+
 * wrap and `j' and `k':
 ```
 "vim.normalModeKeyBindingsNonRecursive": [
