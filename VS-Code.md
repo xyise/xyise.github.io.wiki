@@ -13,7 +13,7 @@
 
 * turn off some vim handles
 
-For example, in this way
+For example, add the following to `settings.json`
 ```
     "vim.handleKeys": {
         "<C-b>": false,
@@ -22,6 +22,8 @@ For example, in this way
         "<C-v>": false
     }
 ```
+
+
 | key    | what vim does | alternative |
 | ----------- | ----------- | -- |
 | `C-b`       | backward by one page | `C-u` twice       |
