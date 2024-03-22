@@ -1,3 +1,10 @@
+# D
+## diff briefly
+```
+cvs diff --brief .
+```
+
+
 # L
 ## Log
 
