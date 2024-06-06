@@ -7,12 +7,14 @@
 * https://www.glynholton.com/notes/prepayment/
 
 By definition:
+
 $$\mathrm{CPR} = 1 - (1-\mathrm{SMM}_1)\cdots(1-\mathrm{SMM}_{12})$$
 
 * SMM: single monthly mortality
 * CPR: conditional prepayment rate, annualized SMM
 
 If SMM is constant, 
+
 $$
 \mathrm{CPR} = 1 - (1-\mathrm{SMM})^12\quad\text{approximately}\quad \mathrm{CPR} = 12 \mathrm{SMM}
 $$
