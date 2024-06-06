@@ -1,3 +1,9 @@
+# C
+
+## curtailment
+
+* the option to pay more than the required monthly payment
+
 # P
 
 ## PSA
