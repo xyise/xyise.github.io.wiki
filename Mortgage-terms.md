@@ -18,6 +18,11 @@ $$
 \mathrm{CPR} = 1 - (1-\mathrm{SMM}_{1}) \cdots (1-\mathrm{SMM}_{12})
 $$
 
+$$
+\mathrm{CPR}
+$$
+
+
 * SMM: single monthly mortality
 * CPR: conditional prepayment rate, annualized SMM
 
