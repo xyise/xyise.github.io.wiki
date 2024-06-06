@@ -34,3 +34,21 @@ $$
 
 Weighted average life
 
+## WALA
+
+Weighted average loan age
+
+inverse of WAM
+
+## WAM
+
+* Weighted average maturity
+* [example](https://www.investopedia.com/terms/w/weightedaveragematurity.asp#:~:text=Example%20of%20How%20WAM%20Is%20Computed)
+
+For example, original WAM is calculated.
+
+
+
+
+
+
