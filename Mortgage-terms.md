@@ -23,3 +23,14 @@ $$
 
 ![image](https://github.com/xyise/xyise.github.io/assets/37038999/e5685945-ef41-4104-8a2b-b7f915bbcb8b)
 
+# W
+
+## WAC
+
+* Weighted average coupon across the underlying pools
+* [Nice example](https://www.investopedia.com/terms/w/wac.asp#:~:text=For%20example%2C%20suppose%20a%20MBS%20is%20composed)
+
+## WAL
+
+Weighted average life
+
