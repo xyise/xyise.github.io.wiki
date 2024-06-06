@@ -15,7 +15,7 @@
 By definition:
 
 $$
-\mathrm{CPR} = 1 - (1-\mathrm{SMM}_1)\cdots(1-\mathrm{SMM}_{12})
+\mathrm{CPR} = 1 - (1-\mathrm{SMM}_1) \cdots (1-\mathrm{SMM}_{12})
 $$
 
 * SMM: single monthly mortality
