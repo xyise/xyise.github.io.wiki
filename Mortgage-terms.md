@@ -1,3 +1,6 @@
+# References
+* guide: https://www.sfu.ca/~rjones/bus864/readings/DBGMresearch_2003_CMO_intro.pdf
+
 # C
 
 ## curtailment
