@@ -34,6 +34,14 @@ $$
 
 ![image](https://github.com/xyise/xyise.github.io/assets/37038999/e5685945-ef41-4104-8a2b-b7f915bbcb8b)
 
+# T
+
+## TBA
+* CME: [here](https://www.cmegroup.com/articles/whitepapers/understanding-30-year-umbs-tba-futures-and-its-delivery-process.html) more on their futures but also some info on TBA forwards as well. 
+* SIFMA
+  * notification dates: https://www.sifma.org/resources/general/mbs-notification-and-settlement-dates/
+  * class A, B, C, D are in page 849, SSB
+
 # W
 
 ## WAC
