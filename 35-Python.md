@@ -1,3 +1,5 @@
+
+
 # references
 * https://rhodesmill.org/brandon/
 * https://www.fluentpython.com/
@@ -309,6 +311,102 @@ print(re.split(ptn, str))
 ['  ', '.,!']
 ['abc', 'erefe', 'fe']
 ```
+# T
+
+## Tensor Flow basic
+### vs numpy
+
+| tensorflow | numpy | comments |
+| :--: | :--: | :--: |
+| `tf.constant([[1., 2., 3.], [4., 5., 6.]], dtype=tf.float32)` | `np.array([[1., 2., 3.], [4., 5., 6.]], dtype=float)` | immutable |
+| `tf.Variable([[1., 2., 3.], [4., 5., 6.]])` | | mutable |
+| `tf.transpose(x)` | `x.T` | `np.transpose()` as well |
+| `tf.reduce_sum(x)` | `np.sum(x)` | |
+| `tf.assign()` | `place` or `copyto` | in-place |
+| `tf.assgn_add()` | `+=` | |
+| `tf.linspace(-2, 2, 201)` | `np.linspace(-2, 2, 201)` | |
+| `tf.newaxis` | `np.newaxis` | |
+
+### auto diff
+
+code: 
+
+    # function
+    def f(x):
+        y = x**2 + 2*x - 5
+        return y
+
+    x = tf.Variable(1.0)
+    print('f(x)', f(x))
+
+    # define gradient (dy/dx)
+    with tf.GradientTape() as tape:
+        y = f(x)
+    g_x = tape.gradient(y, x)
+
+    print('df/dx', g_x)
+   
+output: 
+
+    f(x) tf.Tensor(-2.0, shape=(), dtype=float32)
+    df/dx tf.Tensor(4.0, shape=(), dtype=float32)
+
+### Graph and Optimization
+
+* Use tf.function decorator
+* Make things a *graph* behind the scene
+
+Code:
+
+    @tf.function
+    def my_func(x):
+        print('tracing.\n')
+        return tf.reduce_sum(x)
+
+    x = tf.constant([1,2,3])
+    print('** first time')
+    print(my_func(x))
+    print('** second time')
+    print(my_func(5 * x))   
+    
+Output: 
+
+    ** first time
+    tracing.
+
+    tf.Tensor(6, shape=(), dtype=int32)
+    ** second time
+    tf.Tensor(30, shape=(), dtype=int32)
+
+### Module `tf.Module`
+
+To save a class (variables, function graphes), etc
+
+Create & Save
+
+    class MyModule(tf.Module):
+        def __init__(self, value):
+            self.weight = tf.Variable(value)
+
+        @tf.function
+        def multiply(self, x):
+            return x * self.weight
+
+    mod = MyModule(3)
+    mod.multiply(tf.constant([1,2,3,4]))
+
+    save_path = './saved'
+    tf.saved_model.save(mod, save_path)
+
+reload
+
+    reloaded = tf.saved_model.load(save_path)
+    reloaded.multiply(tf.constant([1,2,3,10]))
+
+
+
+
+
 
 # V
 
