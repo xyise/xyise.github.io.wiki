@@ -1,3 +1,10 @@
+Root folder: [here in google drive](https://drive.google.com/drive/folders/0B0gbg67Ym8LpY2ZhOWY3NjgtN2UyNi00N2Y3LWIwOTQtY2JjMzRkZTQzOTY1?resourcekey=0-ysoGex2OfY8Rvp-oz5Y7Pg)
+
+Factor Models
+[A Practitioner's Guide to Factor Models](https://drive.google.com/file/d/1ukpQ0_gOMUyWab3kUIrrtb_IfBWT4g6m/view?usp=drive_link)
+
+
+
 # books to read
 * [12-Rules-Life](https://www.amazon.co.uk/12-Rules-Life-Antidote-Chaos-ebook/dp/B078C6C7QS/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1658320249&sr=1-3) (recommended by Oh)
 * [Keep Sharp Build Better Brain](https://www.amazon.co.uk/Keep-Sharp-Build-Better-Brain/dp/1501166735) (recommended by Oh)
@@ -71,3 +78,6 @@
 * [nicholas burgess](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1728976), [danny b (linkedin)](https://www.linkedin.com/in/danny-butvinik/)
 * [scott hosking](http://scotthosking.com/) (ML & Climante)
 * [steve nouri](https://www.linkedin.com/in/stevenouri/) (nice plots)
+
+
+
