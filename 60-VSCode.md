@@ -76,6 +76,9 @@ To accept terminal inputs during debugging sessions, set the *console* setting t
 
 ![test](https://user-images.githubusercontent.com/37038999/168449409-0576a82c-6ad1-4b38-ad96-80399197037a.png)
 
+![image](https://github.com/user-attachments/assets/043f529b-acac-4532-a594-d6ffa5e98d9f)
+
+
 * But there seems to be an **error** of looking for 'ref' folder. To fix this, use *Omnisharp: Use Modern Net* in the settings. 
 
 
