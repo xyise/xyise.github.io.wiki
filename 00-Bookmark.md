@@ -79,5 +79,119 @@ Factor Models
 * [scott hosking](http://scotthosking.com/) (ML & Climante)
 * [steve nouri](https://www.linkedin.com/in/stevenouri/) (nice plots)
 
+# NLP Notes
+ * https://karpathy.ai/ (tesla ai)
+* [part of speech tagging, hmm](https://www.coli.uni-saarland.de/~thorsten/publications/Brants-ANLP00.pdf): original paper
+* hmm tutorial: https://web.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf
+* https://web.stanford.edu/~jurafsky/slp3/9.pdf and other chapters
+* https://web.stanford.edu/~jurafsky/slp3/
+* another lecture in cs: https://tensorflowkorea.files.wordpress.com/2017/03/cs224n-2017winter-notes-all.pdf
+* https://courses.cs.washington.edu/courses/csep517/18au/
+* Journal of Machine Learning Research: https://jmlr.org/
+ * Latent Dirichlet Allocation https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf
+* sentiment analysis: 
+ * http://ai.stanford.edu/~amaas/data/sentiment/
+ * https://aegis4048.github.io/
+* https://www.youtube.com/watch?v=FkckgwMHP2s&ab_channel=TheSchoolofInformaticsattheUniversityofEdinburgh
+* https://arxiv.org/abs/2111.00526#
+* https://aerinykim.medium.com/
+* [WikiSQL](https://github.com/salesforce/WikiSQL)
+* https://journals.sagepub.com/doi/full/10.1177/2633105520963045
+* python, animation [here](https://towardsdatascience.com/how-to-create-mathematical-animations-like-3blue1brown-using-python-f571fb9da3d1)
+* https://towardsdatascience.com/five-advanced-plots-in-python-matplotlib-134bfdaeeb86
+* http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/
+* https://www.jmlr.org/
+* Elman: https://onlinelibrary.wiley.com/doi/epdf/10.1207/s15516709cog1402_1
+* CNN: https://cs231n.github.io/neural-networks-3/#loss
+* https://arxiv.org/abs/1211.5063
+* LSTM:
+  * Chris Olah's LSTM post
+  * Edwin Chen's LSTM post
+  * Andrej Karpathy's lecture on RNNs and LSTMs from CS231
+* RNN: great introductory article. http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+* web tutorial: https://web.archive.org/web/20190106151528/https://skymind.ai/wiki/lstm
+
+* word2vec:
+ * https://video.udacity-data.com/topher/2018/October/5bc56d28_word2vec-mikolov/word2vec-mikolov.pdf
+ * https://video.udacity-data.com/topher/2018/October/5bc56da8_distributed-representations-mikolov2/distributed-representations-mikolov2.pdf
+
+* LSTM vs GRU: 
+ * https://arxiv.org/abs/1412.3555
+ * https://arxiv.org/abs/1506.02078
+ * https://arxiv.org/pdf/1503.04069.pdf
+ * http://proceedings.mlr.press/v37/jozefowicz15.pdf
+ * https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+ * https://arxiv.org/abs/1703.03906v2
+ * https://arxiv.org/abs/1610.09975
+ * https://arxiv.org/abs/1303.5778
+ * https://arxiv.org/abs/1409.3215
+ * https://arxiv.org/abs/1411.4555
+ * https://arxiv.org/abs/1502.04623
+ * http://www.aclweb.org/anthology/P15-2116
+
+* LSTM: https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+* RNN, Keras: https://ahstat.github.io/RNN-Keras-understanding-computations/
+* other links: https://www.dropbox.com/scl/fi/2xh162b8j7fvm9ualquy1/papers.gdoc?dl=0&rlkey=7v1fweh8jghk7b4uvf23z7g7d
+
+* book bayesian: https://bayesoptbook.com/book/bayesoptbook_a4.pdf
+
+* nice blog/youtube: http://jalammar.github.io/
+
+* google translation
+ * https://arxiv.org/pdf/1609.08144.pdf
+ * https://arxiv.org/pdf/1602.06023.pdf
+
+* Attention: 
+ * https://arxiv.org/abs/1706.03762
+ * https://www.youtube.com/watch?v=rBCqOTEfxvg&ab_channel=PiSchool
+ 
+ 
+* RL
+ * https://arxiv.org/abs/2106.02039 (recommended by AK) 
+
+* Blog:
+ * https://karpathy.github.io/
+
+* Speech Feature Extraction Techniques: A Review: https://www.ijcsmc.com/docs/papers/March2015/V4I3201545.pdf
+
+
+* ASR:
+ * Traditiaonl AST: https://www.youtube.com/watch?v=PJ_KCTsOCrs&ab_channel=ComputerHistoryMuseum
+ * Raj, Bhiksha, and Rita Singh. "Design and implementation of speech recognition systems." Carnegie Mellon School of Computer Science (2011)
+  * http://www.cs.cmu.edu/~bhiksha/courses/11-756.asr/spring2014/lectures/class7-8.hmm.pdf
+  * http://www.cs.cmu.edu/~bhiksha/courses/11-756.asr/spring2014/lectures/class9.continuousspeech.pdf
+  * http://asr.cs.cmu.edu/spring2011/class21.6apr/class21.subwordunits.pdf
+N-Grams:
+* https://lagunita.stanford.edu/c4x/Engineering/CS-224N/asset/slp4.pdf
+* http://web.stanford.edu/class/cs124/lec/languagemodeling2016.pdf
+CTC: 
+* http://machinelearning.wustl.edu/mlpapers/paper_files/icml2006_GravesFGS06.pdf
+CTC Implementation options
+* TensorFlow: https://www.tensorflow.org/versions/r0.12/api_docs/python/nn/connectionist_temporal_classification__ctc_
+* Keras: https://www.tensorflow.org/api_docs/python/tf/contrib/keras/backend/ctc_batch_cost
+* CTC-Warp: https://github.com/baidu-research/warp-ctc
+
+Taking Raw audio: https://pdfs.semanticscholar.org/a566/cd4a8623d661a4931814d9dffc72ecbf63c4.pdf
+
+
+
+
+Deep Speech  (Baidu)
+* https://arxiv.org/pdf/1512.02595v1.pdf
+* https://www.youtube.com/watch?v=g-sndkf7mCs
+* https://cs.stanford.edu/~acoates/ba_dls_speech2016.pdf
+
+Language modelling with CTC
+Gram-CTC (Baidu)
+* https://arxiv.org/pdf/1703.00096.pdf
+Weighted finite-state transducers (WFSTs)
+* https://arxiv.org/pdf/1507.08240.pdf
+* http://people.csail.mit.edu/jrg/meetings/CTC-Dec07.pdf
+
+
+# GAN
+* GAN, Risk Management (MS thesis, Oxford): https://www.natixis.com/upload/docs/application/pdf/2021-01/lucas-benedikt_fiechner_thesis-_risk_management_with_gan.pdf
+* GAN, VaR. https://arxiv.org/pdf/2109.10072.pdf
+* https://arxiv.org/abs/1904.11419
 
 
