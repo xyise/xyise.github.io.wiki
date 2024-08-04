@@ -1,17 +1,22 @@
 # dates
 
+## count number of days
 ```python
 if month <= 2:
-  mhold = 0
-  yhold = year - 1
+  m_adj = 0
+  y_adj = year - 1
 else:
-  mhold = (int)(.4 * month + 2.3)
-  yhold = year
+  m_adj = (int)(.4 * month + 2.3)
+  y_adj = year
   
-index = (int)(yhold/4.0) - (int)(yhold/100.0) + (int)(yhold/400.0)
+index = (int)(y_adj/4.0) - (int)(y_adj/100.0) + (int)(y_adj/400.0)
 
-days = 365 * year + 31 * (month-1) + day + index - mhold
+days = 365 * year + 31 * (month-1) + day + index - m_adj
 ```
-mhold table:
+m_adj table:
 
-![image](https://gist.github.com/assets/37038999/d033bf5e-328d-4123-a509-a677ec8eac2a)
+|month|1|2|3|4|5|6|7|8|9|10|11|12|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|m_adj|0|0|3|3|4|4|5|5|5|6|6|7|
+
+
