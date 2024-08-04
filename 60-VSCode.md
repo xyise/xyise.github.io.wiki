@@ -74,8 +74,6 @@ To accept terminal inputs during debugging sessions, set the *console* setting t
 * To set up unit tests, follow [this](https://docs.microsoft.com/en-gb/dotnet/core/tutorials/testing-library-with-visual-studio-code?pivots=dotnet-6-0).
 * To debug, one can click CodeLens test buttons (e.g. Debug All Tests) in the test cs file. 
 
-![test](https://user-images.githubusercontent.com/37038999/168449409-0576a82c-6ad1-4b38-ad96-80399197037a.png)
-
 ![image](https://github.com/user-attachments/assets/043f529b-acac-4532-a594-d6ffa5e98d9f)
 
 
