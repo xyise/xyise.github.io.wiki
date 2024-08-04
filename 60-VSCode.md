@@ -1,5 +1,12 @@
 Some behaviours I keep forgetting... when working vs code with python
 
+# container
+
+If vs-code container does not work well.. clear!
+```
+rm -rf ~/.vscode-server
+```
+
 # settings
 * file association: to disable certain groups. 
 	```
