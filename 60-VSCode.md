@@ -7,6 +7,80 @@ If vs-code container does not work well.. clear!
 rm -rf ~/.vscode-server
 ```
 
+# C-Sharp, VS Code and C-Sharp
+following [this](https://docs.microsoft.com/en-gb/dotnet/core/tutorials/with-visual-studio-code?pivots=dotnet-6-0)....
+
+# dotnet commands
+
+
+## Create
+
+`dotnet new`
+
+* new solution file: `dotnet new sln`
+* new console project: `dotnet new console -o MyConsoleProj`
+* new classlib project: `dotnet new classlib -o MyClasslibProj`
+* for help: `dotnet new -h`
+* for list of project templates (sln, console, classlib, etc): `dotnet new -l`
+
+## Solution
+
+A solution is a collection of projects.
+
+* To add a project into the solution: `dotnet sln add MyClasslibProj/MyClasslibProj.csproj`
+* for help: `dotnet sln add -h`
+
+## Reference
+
+Dependences should be sorted out
+
+* To add the class project to the console project: `dotnet add MyConsoleProj/MyConsoleProj.csproj reference MyClassLibProj/MyClassLibProj.csproj`
+* To add a NuGet package into a project: 
+  * go to the project folder
+  * `dotnet add package MathNet.Numerics`
+  * If the intelisense does not work, just reload the window (duh...)
+
+## Build & RUn
+
+* To build, execute from the solution folder: `dotnet build`
+* To run: `dotnet run --project MyConsoleProj/MyConsoleProj.csproj`
+* to run unit test: `dotnet test MyTestProj/MyTestProj.csproj` (see [this](https://docs.microsoft.com/en-gb/dotnet/core/tutorials/testing-library-with-visual-studio-code?pivots=dotnet-6-0) for how to set up unit test projects.)
+
+# VS Code Launch and Debug
+
+## asset files
+
+Supposedly, when a C-sharp file is opened first time, there should be a prompts to add 
+two asset files (see below) under *.vscode* folder.  
+If not, run '.NET: enerate Assets for Build and Debug'. from the VSCode palette.
+
+Asset files: 
+* *launch.json*: to set the debug run: Run -> Start Debugging (or F5)
+* *tasks.json*: to set the build behaviour: Terminal -> Run Build Task (Ctrl-Shift-B)
+
+## Debug
+
+### Startup Project
+
+* The startup project is set by setting the dll path at the *program* setting in *launch.json*. 
+* This is equivalent to *Set as Startup Project* in the standard Visual Studio. 
+
+### Terminal input
+
+To accept terminal inputs during debugging sessions, set the *console* setting to *integratedTerminal* in *launch.json*
+
+### Unit Test error
+
+* To set up unit tests, follow [this](https://docs.microsoft.com/en-gb/dotnet/core/tutorials/testing-library-with-visual-studio-code?pivots=dotnet-6-0).
+* To debug, one can click CodeLens test buttons (e.g. Debug All Tests) in the test cs file. 
+
+![test](https://user-images.githubusercontent.com/37038999/168449409-0576a82c-6ad1-4b38-ad96-80399197037a.png)
+
+* But there seems to be an **error** of looking for 'ref' folder. To fix this, use *Omnisharp: Use Modern Net* in the settings. 
+
+
+
+
 # settings
 * file association: to disable certain groups. 
 	```
