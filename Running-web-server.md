@@ -9,6 +9,7 @@
 * adding user page: https://www.pugetsystems.com/labs/hpc/note-how-to-setup-apache-on-ubuntu-22-04-for-user-public_html/
 * http -> https
   * use Certbot, https://letsencrypt.org/getting-started/
+  * check the expiry: `sudo certbot certificates`
   * background: https://askubuntu.com/questions/1452161/enable-https-on-my-server
 
 * router admin (personal): http://orbilogin.com/index.htm
