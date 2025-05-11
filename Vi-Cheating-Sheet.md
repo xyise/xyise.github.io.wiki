@@ -9,10 +9,11 @@
 :set listchars=eol:¬,tab:>·,trail:␣,extends:>,precedes:<,space:␣
 :set list
 ```
+* insert: `i` (at), `a` (after), `A` (line end), `I` (non-whitespace line begin)
 
 * copy: `yl` ((next) character), `yy` (line)
 * cut: `dl` = `x` ((next) character), `dd` (line)
-
+* paste: `p` (after), `P` (before)
 * paste from clipboard
 ```
 :set paste
@@ -24,6 +25,7 @@
    * `i`, `j`, `k`, `l`
    * `gg` (start), `G` (end), `[number]G` (go)
    * `w` (next word), `b` (back/begin word), `e` (end of word)
+   * `0` (line begin), `$` (line end), `_` = `^` (non-whitespace begin), 
    * `<CON-u/d>` (1/2 page backward / forward), `<CON-b/f>` (a page backward / forward), 
    * `<CON-o>` (older position), `<CON-i>` (newer position)
 
@@ -43,6 +45,7 @@
    * `:%s/\<foo\>/bar/gci`: and case insensitive (`i`)
 
 * line number: `set nu`
+
 
 * split: `:split` (horizontal), `:vsplit` (vertical), `<C-w i/j/k/l>` (move)
 * tab: `:tabnew`
