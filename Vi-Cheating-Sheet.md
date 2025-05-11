@@ -47,13 +47,15 @@
 * line number: `set nu`
 
 
-* split: `:split` (horizontal), `:vsplit` (vertical), `<C-w i/j/k/l>` (move)
+* split: 
+  * `:split` (horizontal), `:vsplit` (vertical), `<C-w i/j/k/l>` (move)
+  * `<CON+w> <HL>` (horizontal to vertical), `<CON+w> <KJ>` (vertical to horizontal)
 * tab: `:tabnew`
 * files: `:e .` = `:Ex` (browse), `bro[wse] ol[dfiles][!]` (old files)
 
 REMOTE? 
 
-Tree
+Tree (v8 +)
 ```
 let g:netrw_banner = 0
 let g:netrw_browse_split = 4
