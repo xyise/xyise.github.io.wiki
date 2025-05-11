@@ -52,3 +52,7 @@
 * files: `:e .` = `:Ex` (browse), `bro[wse] ol[dfiles][!]` (old files)
 
 REMOTE? 
+
+# Extensions
+
+* https://kien.github.io/ctrlp.vim/
