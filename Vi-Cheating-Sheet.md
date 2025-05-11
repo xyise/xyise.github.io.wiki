@@ -1,4 +1,20 @@
 
+* `u`: undoes the last thing
+* `U`: restores the current line
+* `v` vs `<CON-v>`: visual mark
+
+* line wrap: `:set nowrap` and `:set wrap`
+* white spaces:
+```
+:set listchars=eol:¬,tab:>·,trail:␣,extends:>,precedes:<,space:␣
+:set list
+```
+* paste from clipboard
+```
+:set paste
+<SHIFT-INSERT>
+:set nopaste
+```
 
 
 
